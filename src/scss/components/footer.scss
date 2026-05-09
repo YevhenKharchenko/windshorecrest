@@ -1,5 +1,5 @@
 .footer {
-  background: #5f7b88;
+  background: #787ba3;
 
   @include media(desktop) {
   }
@@ -35,13 +35,13 @@
 }
 
 .footer-top-text {
-  font-family: 'Chiron GoRound TC', sans-serif;
+  font-family: 'Comfortaa', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.6;
+  line-height: 1.5;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #eef5f7;
+  color: #fafafa;
 
   @include media(desktop) {
     min-width: 237px;
@@ -71,23 +71,23 @@
 }
 
 .footer-link {
-  font-family: 'Chiron GoRound TC', sans-serif;
+  font-family: 'Comfortaa', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.6;
-  color: #eef5f7;
+  line-height: 1.5;
+  color: #fafafa;
 
   @include media(desktop) {
   }
 }
 
 .footer-text {
-  font-family: 'Chiron GoRound TC', sans-serif;
+  font-family: 'Comfortaa', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.6;
+  line-height: 1.5;
   text-align: center;
-  color: #eef5f7;
+  color: #fafafa;
 
   @include media(desktop) {
     order: 2;

@@ -1,19 +1,17 @@
 .hero-section {
-  background: linear-gradient(270deg, #aeddf2 0%, #8bc4dd 100%);
-
   @include media(desktop) {
   }
 }
 
 .hero-bg-wrapper {
-  padding-top: 80px;
-  padding-bottom: 40px;
+  padding-top: 96px;
+  padding-bottom: 36px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
   background-image: url(../img/hero/hero-bg-mob.jpg);
   background-repeat: no-repeat;
-  background-position: bottom 139px center;
+  background-position: bottom center;
   background-size: auto;
 
   @include media(desktop) {
@@ -21,7 +19,6 @@
     padding-bottom: 80px;
     max-width: 1440px;
     background-image: url(../img/hero/hero-bg-desk.jpg);
-    background-position: bottom center;
   }
 }
 
@@ -41,74 +38,84 @@
 }
 
 .hero-main-title {
-  font-family: 'Squada One', sans-serif;
+  text-shadow: 1px 3px 2px rgba(52, 57, 69, 0.5);
+  font-family: 'Staatliches', sans-serif;
   font-weight: 400;
-  font-size: 48px;
-  line-height: 1.2;
+  font-size: 80px;
+  line-height: 1;
   text-transform: uppercase;
   text-align: center;
-  color: #eef5f7;
+  color: #fafafa;
   margin-bottom: 16px;
 
   @include media(desktop) {
-    font-size: 64px;
-    text-align: left;
-    margin-bottom: 32px;
+    font-size: 120px;
   }
 }
 
 .hero-subtitle {
-  font-family: 'Squada One', sans-serif;
+  text-shadow: 1px 3px 2px rgba(52, 57, 69, 0.5);
+  font-family: 'Staatliches', sans-serif;
   font-weight: 400;
-  font-size: 28px;
-  line-height: 1.2;
+  font-size: 30px;
+  line-height: 1.4;
   text-transform: uppercase;
   text-align: center;
-  color: #63666b;
+  color: #fafafa;
+  margin-bottom: 32px;
+
+  @include media(desktop) {
+    font-size: 48px;
+    margin-bottom: 56px;
+  }
+}
+
+.hero-top-text {
+  font-family: 'Comfortaa', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.5;
+  text-align: center;
+  color: #343945;
   margin-bottom: 16px;
 
   @include media(desktop) {
-    font-size: 32px;
-    text-align: left;
-    margin-bottom: 32px;
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+}
+
+.hero-top-text-br {
+  display: block;
+
+  @include media(desktop) {
+    display: none;
   }
 }
 
 .hero-text {
-  font-family: 'Chiron GoRound TC', sans-serif;
+  font-family: 'Comfortaa', sans-serif;
   font-weight: 400;
-  font-size: 12px;
-  line-height: 1.6;
+  font-size: 16px;
+  line-height: 1.5;
   text-align: center;
   color: #343945;
-  max-width: 313px;
-  margin-left: auto;
-  margin-right: auto;
-  margin-bottom: 240px;
+  margin-bottom: 26px;
 
   @include media(desktop) {
-    font-size: 16px;
-    text-align: left;
-    max-width: 618px;
-    margin: 0;
-    margin-bottom: 64px;
-  }
-}
-
-.hero-text-br {
-  display: none;
-
-  @include media(desktop) {
-    display: block;
+    max-width: 869px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 56px;
   }
 }
 
 .hero-btn {
-  box-shadow: 2px 3px 3px 0 rgba(40, 64, 112, 0.5);
-  background: #ffd863;
-  border: 1px solid #5f7b88;
-  border-radius: 16px;
-  padding: 13px 35px;
+  box-shadow: 2px 3px 3px 0 rgba(113, 88, 156, 0.5);
+  background: #71589c;
+  border: 1px solid #9cb4ce;
+  border-radius: 999px;
+  padding: 17px 35px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -116,30 +123,28 @@
   max-width: 320px;
   margin-left: auto;
   margin-right: auto;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
   transition: background 0.3s ease-in-out;
 
   &:hover,
   &:focus,
   &:active {
-    background: linear-gradient(180deg, #ffd863 0%, #dfa802 100%);
+    background: linear-gradient(180deg, #7e57c2 0%, #4a3078 100%);
   }
 
   @include media(desktop) {
-    margin: 0;
-    margin-bottom: 93px;
+    margin-bottom: 16px;
   }
 }
 
 .hero-bottom-text {
-  font-family: 'Chiron GoRound TC', sans-serif;
-  font-weight: 400;
+  font-family: 'Comfortaa', sans-serif;
+  font-weight: 600;
   font-size: 10px;
   line-height: 1.6;
-  color: #63666b;
+  text-align: center;
+  color: #343945;
 
   @include media(desktop) {
-    font-size: 12px;
-    text-align: left;
   }
 }
