@@ -1,7 +1,11 @@
 .about-section {
-  background: #d1e3ee;
+  background-image: url(../img/about/about-bg-mob.jpg);
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: auto;
 
   @include media(desktop) {
+    background-image: url(../img/about/about-bg-desk.jpg);
   }
 }
 
@@ -10,7 +14,6 @@
   padding-bottom: 64px;
 
   @include media(desktop) {
-    padding-top: 64px;
     padding-bottom: 80px;
   }
 }
@@ -36,21 +39,13 @@
 }
 
 .about-text {
-  font-family: 'Chiron GoRound TC', sans-serif;
+  font-family: 'Comfortaa', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.6;
+  line-height: 1.5;
   text-align: center;
   color: #343945;
 
   @include media(desktop) {
-  }
-}
-
-.about-text-br {
-  display: none;
-
-  @include media(desktop) {
-    display: block;
   }
 }

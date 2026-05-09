@@ -1,5 +1,11 @@
 .cta-section {
+  background-image: url(../img/cta/cta-bg-mob.jpg);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: auto;
+
   @include media(desktop) {
+    background-image: url(../img/cta/cta-bg-desk.jpg);
   }
 }
 
@@ -8,7 +14,6 @@
   padding-bottom: 64px;
 
   @include media(desktop) {
-    padding-top: 64px;
     padding-bottom: 80px;
   }
 }
@@ -34,15 +39,19 @@
 }
 
 .cta-text {
-  font-family: 'Chiron GoRound TC', sans-serif;
+  font-family: 'Comfortaa', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.6;
+  line-height: 1.5;
   text-align: center;
   color: #343945;
+  max-width: 263px;
+  margin-left: auto;
+  margin-right: auto;
   margin-bottom: 32px;
 
   @include media(desktop) {
+    max-width: 388px;
     margin-bottom: 48px;
   }
 }
@@ -56,6 +65,8 @@
 }
 
 .cta-btn {
+  margin-bottom: 0;
+
   @include media(desktop) {
     margin-left: auto;
     margin-right: auto;

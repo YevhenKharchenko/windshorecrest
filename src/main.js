@@ -1,2 +1,3 @@
 import './js/header.js';
-import './js/works.js';
+import './js/challenge.js';
+import './js/gameplay.js';

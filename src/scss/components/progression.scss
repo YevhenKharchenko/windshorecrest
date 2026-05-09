@@ -1,4 +1,5 @@
 .progression-section {
+  background: #bccbda;
 }
 
 .progression-bg-wrapper {
@@ -6,7 +7,6 @@
   padding-bottom: 64px;
 
   @include media(desktop) {
-    padding-top: 64px;
     padding-bottom: 80px;
   }
 }
@@ -26,28 +26,6 @@
   }
 }
 
-.progression-text {
-  font-family: 'Chiron GoRound TC', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 1.6;
-  text-align: center;
-  color: #343945;
-  margin-bottom: 32px;
-
-  @include media(desktop) {
-    margin-bottom: 48px;
-  }
-}
-
-.progression-text-br {
-  display: none;
-
-  @include media(desktop) {
-    display: block;
-  }
-}
-
 .progression-content-wrapper {
   display: flex;
   flex-direction: column;
@@ -60,26 +38,44 @@
   }
 }
 
-.progression-img-desk {
-  display: none;
+.progression-text-container {
+  display: flex;
+  flex-direction: column;
 
   @include media(desktop) {
-    display: block;
-    min-width: 196px;
+    gap: 1em;
+    max-width: 293px;
+  }
+}
+
+.progression-text {
+  font-family: 'Comfortaa', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #343945;
+
+  @include media(desktop) {
+    text-align: left;
+  }
+}
+
+.progression-img {
+  box-shadow: 1px 2px 2px 0 rgba(52, 57, 69, 0.4);
+  border-radius: 16px;
+
+  @include media(desktop) {
+    min-width: 289px;
   }
 }
 
 .progression-list {
   display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  align-items: stretch;
-  gap: 8px;
+  flex-direction: column;
+  gap: 16px;
 
   @include media(desktop) {
-    flex-direction: column;
-    align-items: start;
-    gap: 16px;
     max-width: max-content;
   }
 }
@@ -87,11 +83,8 @@
 .progression-list-item {
   padding: 8px 0;
   display: flex;
-  flex-direction: column;
   align-items: center;
-  width: 100%;
-  gap: 6px;
-  max-width: 160px;
+  gap: 8px;
 
   &:nth-child(1) {
     .progression-item-circle {
@@ -124,12 +117,10 @@
 }
 
 .progression-item-circle {
-  border: 2px solid #d1e3ee;
   box-shadow:
     inset 0 4px 4px 0 rgba(53, 70, 97, 0.3),
     inset 0 -1px 3px 0 rgba(250, 245, 232, 0.7);
   border-radius: 100%;
-  stroke-width: 2px;
   min-width: 16px;
   width: 16px;
   height: 16px;
@@ -139,20 +130,12 @@
 }
 
 .progression-item-text {
-  font-family: 'Chiron GoRound TC', sans-serif;
+  font-family: 'Comfortaa', sans-serif;
   font-weight: 400;
-  font-size: 12px;
-  line-height: 1.6;
-  text-align: center;
+  font-size: 16px;
+  line-height: 1.5;
   color: #343945;
 
   @include media(desktop) {
-    font-size: 16px;
-  }
-}
-
-.progression-img {
-  @include media(desktop) {
-    min-width: 196px;
   }
 }

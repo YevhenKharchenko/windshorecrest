@@ -1,4 +1,6 @@
 .works-section {
+  background: #bccbda;
+
   @include media(desktop) {
   }
 }
@@ -9,17 +11,16 @@
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
-  overflow: hidden;
-  position: relative;
 
   @include media(desktop) {
-    padding-top: 64px;
     padding-bottom: 80px;
     max-width: 1440px;
   }
 }
 
 .works-container {
+  @include media(desktop) {
+  }
 }
 
 .works-title {
@@ -27,94 +28,87 @@
   }
 }
 
-.works-subtitle {
+.works-text {
+  font-family: 'Comfortaa', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #343945;
+  margin-bottom: 32px;
+
   @include media(desktop) {
+    margin-bottom: 48px;
   }
 }
 
-.works-swiper-container {
-  max-width: 271px;
-  margin-left: auto;
-  margin-right: auto;
+.works-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 8px;
 
   @include media(desktop) {
-    max-width: 1440px;
-  }
-}
-
-.works-swiper-container.show {
-  visibility: visible;
-}
-
-.works-swiper-wrapper {
-  @include media(desktop) {
-    display: flex;
+    flex-wrap: nowrap;
     justify-content: center;
-    align-items: stretch;
     gap: 32px;
   }
 }
 
-.works-slide {
-  background: #344b56;
+.works-list-item {
+  box-shadow: 1px 2px 2px 0 rgba(52, 57, 69, 0.4);
+  background: #fafafa;
+  border: 2px solid #9cb4ce;
   border-radius: 16px;
-  padding: 32px 24px;
-  max-width: 271px;
-  display: flex !important;
+  padding: 22px 2px;
+  display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 16px;
+  gap: 8px;
+  width: 100%;
+  max-width: 164px;
 
   @include media(desktop) {
+    padding: 30px;
+    max-width: 240px;
   }
 }
 
-.works-item-img {
+.works-item-number {
+  font-family: 'Staatliches', sans-serif;
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 1;
+  text-transform: uppercase;
+  text-align: center;
+  color: #63666b;
+
   @include media(desktop) {
   }
 }
 
 .works-item-title {
-  font-family: 'Chiron GoRound TC', sans-serif;
-  font-weight: 400;
-  font-size: 24px;
-  line-height: 1.6;
+  font-family: 'Comfortaa', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.5;
   text-align: center;
-  color: #eef5f7;
+  color: #343945;
+  max-width: 110px;
 
   @include media(desktop) {
+    max-width: max-content;
   }
 }
 
 .works-item-text {
-  font-family: 'Chiron GoRound TC', sans-serif;
+  font-family: 'Comfortaa', sans-serif;
   font-weight: 400;
-  font-size: 16px;
-  line-height: 1.6;
-  text-align: center;
-  color: #eef5f7;
-
-  @include media(desktop) {
-  }
-}
-
-.works-text {
-  font-family: 'Chiron GoRound TC', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 1.6;
+  font-size: 10px;
+  line-height: 1.5;
   text-align: center;
   color: #343945;
-  margin-top: 48px;
 
   @include media(desktop) {
-  }
-}
-
-.works-text-br {
-  display: block;
-
-  @include media(desktop) {
-    display: none;
   }
 }

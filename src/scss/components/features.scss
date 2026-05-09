@@ -1,7 +1,11 @@
 .features-section {
-  background: #d1e3ee;
+  background-image: url(../img/features/features-bg-mob.jpg);
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: auto;
 
   @include media(desktop) {
+    background-image: url(../img/features/features-bg-desk.jpg);
   }
 }
 
@@ -13,7 +17,6 @@
   margin-right: auto;
 
   @include media(desktop) {
-    padding-top: 64px;
     padding-bottom: 80px;
     max-width: 1440px;
   }
@@ -29,76 +32,73 @@
   }
 }
 
-.features-list {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
+.features-text {
+  font-family: 'Comfortaa', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #343945;
+  margin-bottom: 32px;
 
   @include media(desktop) {
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: stretch;
+    max-width: 738px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.features-text-br {
+  display: none;
+
+  @include media(desktop) {
+    display: block;
+  }
+}
+
+.features-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 8px;
+
+  @include media(desktop) {
+    flex-wrap: nowrap;
     gap: 32px;
   }
 }
 
 .features-list-item {
-  background: #344b56;
-  border: 2px solid #5f7b88;
+  box-shadow: 1px 2px 2px 0 rgba(52, 57, 69, 0.4);
+  background: #787ba3;
+  border: 1px solid #9cb4ce;
   border-radius: 16px;
-  padding: 22px 14px;
+  padding: 31px 15px;
   display: flex;
+  flex-direction: column;
   align-items: center;
   gap: 16px;
   width: 100%;
-  max-width: 323px;
-  margin-left: auto;
-  margin-right: auto;
+  max-width: 160px;
 
-  @include media(desktop) {
-    padding: 30px 22px;
-    flex-direction: column;
-    max-width: 300px;
-    margin: 0;
-  }
-}
-
-.features-item-img {
-  min-width: 80px;
-
-  @include media(desktop) {
-    min-width: 140px;
-  }
-}
-
-.features-item-text-wrapper {
   @include media(desktop) {
   }
 }
 
-.features-item-title {
-  font-family: 'Chiron GoRound TC', sans-serif;
-  font-weight: 400;
-  font-size: 20px;
-  line-height: 1.6;
-  color: #eef5f7;
-  margin-bottom: 16px;
-
+.features-icon {
   @include media(desktop) {
-    font-size: 24px;
-    text-align: center;
   }
 }
 
 .features-item-text {
-  font-family: 'Chiron GoRound TC', sans-serif;
+  font-family: 'Comfortaa', sans-serif;
   font-weight: 400;
-  font-size: 16px;
-  line-height: 1.6;
-  color: #eef5f7;
+  font-size: 10px;
+  line-height: 1.5;
+  text-align: center;
+  color: #fafafa;
 
   @include media(desktop) {
-    text-align: center;
   }
 }
