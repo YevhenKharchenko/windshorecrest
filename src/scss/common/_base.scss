@@ -1,0 +1,112 @@
+:root {
+  font-family: 'Comfortaa', sans-serif;
+  color: $_main_color;
+  background: $_main_bg_color;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.visually-hidden {
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  margin: -1px;
+}
+
+.container {
+  width: 100%;
+  max-width: 375px;
+  padding-right: 16px;
+  padding-left: 16px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    max-width: 1440px;
+    padding-right: 120px;
+    padding-left: 120px;
+  }
+}
+
+.section {
+  scroll-margin-top: 40px;
+
+  @include media(desktop) {
+    scroll-margin-top: 50px;
+  }
+}
+
+.section-title-wrapper {
+  background: #5f7b88;
+  padding-top: 64px;
+
+  @include media(desktop) {
+    padding-top: 80px;
+  }
+}
+
+.section-title-container {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  @include media(desktop) {
+  }
+}
+
+.section-title-circle {
+  background: #71589c;
+  border: 2px solid #bccbda;
+  box-shadow:
+    inset 0 4px 4px 0 rgba(53, 70, 97, 0.3),
+    inset 0 -1px 3px 0 rgba(250, 245, 232, 0.7);
+
+  border-radius: 100%;
+  stroke-width: 2px;
+  min-width: 12px;
+  width: 12px;
+  height: 12px;
+
+  @include media(desktop) {
+  }
+}
+
+.section-title {
+  font-family: 'Comfortaa', sans-serif;
+  font-weight: 700;
+  font-size: 10px;
+  line-height: 1.5;
+  text-align: center;
+  color: #63666b;
+
+  @include media(desktop) {
+  }
+}
+
+.section-subtitle {
+  font-family: 'Staatliches', sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  text-align: center;
+  color: #63666b;
+  margin-bottom: 48px;
+
+  @include media(desktop) {
+  }
+}
